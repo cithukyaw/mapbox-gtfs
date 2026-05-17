@@ -2,18 +2,28 @@
   "agencies": [
     {
       "agencyKey": "namtang",
-      "path": "./gtfs.zip",
-      "exclude": ["calendar", "calendar_dates", "fare_attributes", "fare_rules", "feed_info", "frequencies"]
+      "path": "./gtfs/gtfs.zip",
+      "exclude": [
+        "calendar",
+        "calendar_dates",
+        "fare_attributes",
+        "fare_rules",
+        "feed_info",
+        "frequencies",
+        "transfers",
+        "attributions",
+        "levels",
+        "pathways",
+        "translations"
+      ]
     }
   ],
   "bufferSizeMeters": 400,
   "coordinatePrecision": 5,
-  "outputType": "shape",
+  "outputType": "agency",
   "outputFormat": "lines-and-stops",
   "outputPath": "./data",
   "overwriteExistingFiles": true,
-  "startDate": "20240301",
-  "endDate": "20240331",
   "verbose": true,
   "zipOutput": false
 }

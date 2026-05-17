@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bangkok BTS / MRT Map</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Mapbox GL JS -->
+    <script src='https://api.mapbox.com/mapbox-gl-js/v3.1.2/mapbox-gl.js'></script>
+    <link href='https://api.mapbox.com/mapbox-gl-js/v3.1.2/mapbox-gl.css' rel='stylesheet' />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="map"></div>
+
+    <div class="overlay">
+        <header>
+            <h1>Bangkok Transit Map</h1>
+            <p>BTS, MRT, and Airport Rail Link</p>
+        </header>
+        <div class="controls">
+            <div class="layer-toggle">
+                <input type="checkbox" id="toggle-stations" checked>
+                <label for="toggle-stations">Stations</label>
+            </div>
+            <div class="layer-toggle">
+                <input type="checkbox" id="toggle-lines" checked>
+                <label for="toggle-lines">Lines</label>
+            </div>
+        </div>
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <span>Loading Transit Data...</span>
+        </div>
+        <div id="error-message" class="error-message" style="display: none;"></div>
+    </div>
+
+    <!-- Map Logic -->
+    <script src="map.js"></script>
+</body>
+</html>

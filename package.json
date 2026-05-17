@@ -4,7 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx serve .",
+    "convert": "node scripts/geojson.js",
+    "analyze": "node scripts/analyze_geojson.js",
+    "fix": "node scripts/fix_geojson.js"
   },
   "keywords": [],
   "author": "",

@@ -51,19 +51,20 @@ Serves the project directory with `npx serve`. Open the printed URL (default `ht
 ## Project Structure
 
 ```
-config.json              # gtfs-to-geojson configuration
-gtfs.zip                 # Source GTFS feed
-scripts/
-  geojson.js             # Conversion orchestrator
-  fix_geojson.js         # Post-processing (flattens route properties)
-  analyze_geojson.js     # Rail route analysis utility
-index.html               # Web map page
-map.js                   # Mapbox GL JS map logic
-style.css                # Map page styling
 data/
   namtang.geojson        # Main merged GeoJSON output
   stops/                 # Per-stop GeoJSON files
   log.txt                # Last conversion log
+gtfs
+    gtfs.zip             # Source GTFS feed
+scripts/
+  geojson.js             # Conversion orchestrator
+  fix_geojson.js         # Post-processing (flattens route properties)
+  analyze_geojson.js     # Rail route analysis utility
+config.json              # gtfs-to-geojson configuration
+index.html               # Web map page
+map.js                   # Mapbox GL JS map logic
+style.css                # Map page styling
 ```
 
 ## Configuration
